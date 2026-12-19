@@ -4,7 +4,7 @@ MVP da pós-graduação em Engenharia de Software (PUC-Rio), sprint **Qualidade 
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardobbrito/mvp-pucrio-engenharia-de-software/blob/main/notebooks/MVP_ZeeDog_Recomendacao_Tamanho.ipynb)
 
-> 🎥 **Vídeo de apresentação (até 3 min):** _adicionar o link aqui_
+> 🎥 **Vídeo de apresentação (2min41s):** [video_apresentacao.mp4](video_apresentacao.mp4)
 
 Desenvolvi um sistema que recomenda o **tamanho ideal** de 8 produtos da Zee.Dog (casaco, coleira e seis modelos de peitoral) a partir da **raça** e das **medidas corporais** do cão. Escolhi um modelo de *machine learning* (KNN, depois de compará-lo com Árvore de Decisão, Naïve Bayes e SVM) e o sirvo de forma embarcada numa API Flask, consumida por um front-end HTML/CSS/JS.
 
@@ -44,6 +44,7 @@ Desenvolvi um sistema que recomenda o **tamanho ideal** de 8 produtos da Zee.Dog
 ├── test_modelo.py                    # suíte PyTest (desempenho, ponta a ponta e segurança)
 ├── pyproject.toml                    # configuração do ruff (lint/format) e do pytest
 ├── requirements.txt
+├── video_apresentacao.mp4            # vídeo de apresentação do MVP
 └── README.md
 ```
 
