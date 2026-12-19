@@ -2,6 +2,10 @@
 
 MVP da pós-graduação em Engenharia de Software (PUC-Rio), sprint **Qualidade de Software, Segurança e Sistemas Inteligentes**.
 
+[![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/eduardobbrito/mvp-pucrio-engenharia-de-software/blob/main/notebooks/MVP_ZeeDog_Recomendacao_Tamanho.ipynb)
+
+> 🎥 **Vídeo de apresentação (até 3 min):** _adicionar o link aqui_
+
 Desenvolvi um sistema que recomenda o **tamanho ideal** de 8 produtos da Zee.Dog (casaco, coleira e seis modelos de peitoral) a partir da **raça** e das **medidas corporais** do cão. Escolhi um modelo de *machine learning* (KNN, depois de compará-lo com Árvore de Decisão, Naïve Bayes e SVM) e o sirvo de forma embarcada numa API Flask, consumida por um front-end HTML/CSS/JS.
 
 ![Tela da aplicação](docs/app_screenshot.png)
@@ -38,6 +42,7 @@ Desenvolvi um sistema que recomenda o **tamanho ideal** de 8 produtos da Zee.Dog
 ├── referencia_zeedog.py              # leitura do breedSizes do site (referência externa)
 ├── gerar_dataset.py                  # gera os dois CSVs a partir das fontes
 ├── test_modelo.py                    # suíte PyTest (desempenho, ponta a ponta e segurança)
+├── pyproject.toml                    # configuração do ruff (lint/format) e do pytest
 ├── requirements.txt
 └── README.md
 ```
@@ -63,14 +68,7 @@ python gerar_dataset.py            # 24 cães por raça, seed 42 (reprodutível)
 
 ### 2. Notebook no Google Colab
 
-1. Publique este repositório no GitHub (público).
-2. No notebook, troque a variável `REPO_RAW` pela raiz Raw do repositório:
-   `https://raw.githubusercontent.com/<usuario>/<repositorio>/main`
-   (o notebook lê `data/dataset_zeedog_racas.csv`, `data/racas_tarigs.csv` e `data/raw/breedSizes_zeedog.json` a partir dela)
-3. Abra no Colab (`colab.research.google.com/github/<usuario>/<repositorio>/blob/main/notebooks/MVP_ZeeDog_Recomendacao_Tamanho.ipynb`) e use **Ambiente de execução → Executar tudo**. Leva cerca de 1 minuto.
-4. Para entregar, use **Arquivo → Salvar uma cópia no GitHub**.
-
-Executando localmente (Jupyter/VS Code), o notebook usa a cópia em `data/` enquanto a URL não for configurada e salva os artefatos em `modelo/`.
+Clique no botão **Abrir no Colab** acima e use **Ambiente de execução → Executar tudo** (cerca de 1 minuto). Não é preciso configurar nada: o notebook lê os dados pela URL Raw deste repositório (`REPO_RAW`), a partir de `data/dataset_zeedog_racas.csv`, `data/racas_tarigs.csv` e `data/raw/breedSizes_zeedog.json`.
 
 ### 3. Testes automatizados
 
@@ -89,7 +87,17 @@ Escrevi uma suíte de 40 testes que cobre:
 
 Se alguém substituir o `.pkl` por um modelo pior, os testes de threshold falham e o deploy deve ser bloqueado. (Eu validei isso: troquei pelo Naïve Bayes e 6 testes falharam, com acurácia 0,75.)
 
-### 4. Aplicação web
+### 4. Qualidade de código (análise estática)
+
+```bash
+pip install ruff
+ruff check .          # lint (pycodestyle, pyflakes, isort, bugbear, pyupgrade, pep8-naming)
+ruff format --check . # formatação
+```
+
+Deixei a configuração em `pyproject.toml`; o código e o notebook passam sem avisos.
+
+### 5. Aplicação web
 
 ```bash
 python app/app.py
