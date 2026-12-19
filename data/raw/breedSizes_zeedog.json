@@ -1,0 +1,4854 @@
+{
+  "srd": {
+    "pt_name": "SRD (Sem raça definida)",
+    "en_name": "mutt",
+    "fullName": "srd",
+    "info": "Você tem um SRD? Irado! Como são únicos e exclusivos, selecione a raça que tenha o porte mais parecido com ele para saber os melhores tamanhos dos produtos."
+  },
+  "akita": {
+    "pt_name": "akita",
+    "en_name": "akita",
+    "fullName": "akita",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/akita.png",
+    "imageIpad": "/akita.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "affenpinscher": {
+    "pt_name": "affenpinscher",
+    "en_name": "affenpinscher",
+    "fullName": "affenpinscher",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/affenpinscher.png",
+    "imageIpad": "/affenpinscher_white.png",
+    "leash": [
+      "pp",
+      "xs"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "-",
+      "-"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "pp",
+      "xs"
+    ],
+    "air_mesh": [
+      "pp",
+      "xs"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "american bully": {
+    "pt_name": "american bully",
+    "en_name": "american bully",
+    "fullName": "american_bully",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/american_bully.png",
+    "imageIpad": "/american_bully_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "basenji": {
+    "pt_name": "basenji",
+    "en_name": "basenji",
+    "fullName": "basenji",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/basenji.png",
+    "imageIpad": "/basenji_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "basset hound": {
+    "pt_name": "basset hound",
+    "en_name": "basset hound",
+    "fullName": "basset_hound",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/basset_hound.png",
+    "imageIpad": "/basset_hound_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "beagle": {
+    "pt_name": "beagle",
+    "en_name": "beagle",
+    "fullName": "beagle",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/beagle.png",
+    "imageIpad": "/beagle_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "bearded collie": {
+    "pt_name": "bearded collie",
+    "en_name": "bearded collie",
+    "fullName": "bearded_collie",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/bearded_collie.png",
+    "imageIpad": "/bearded_collie_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "bernese": {
+    "pt_name": "bernese",
+    "en_name": "bernese mountain dog",
+    "fullName": "bernese_mountain_dog",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/bernese_mountain_dog.png",
+    "imageIpad": "/bernese_mountain_dog_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "-",
+      "-"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "bichon frisé": {
+    "pt_name": "bichon frisé",
+    "en_name": "bichon frisé",
+    "fullName": "bichon_frise",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/bichon_frise.png",
+    "imageIpad": "/bichon_frise_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "bichon havanês": {
+    "pt_name": "bichon havanês",
+    "en_name": "bichon havanese",
+    "fullName": "bichon_havanes",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/bichon_havanes.png",
+    "imageIpad": "/bichon_havanes_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "border collie": {
+    "pt_name": "border collie",
+    "en_name": "border collie",
+    "fullName": "border_collie",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/border_collie.png",
+    "imageIpad": "/border_collie_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "boiadeiro australiano": {
+    "pt_name": "boiadeiro australiano",
+    "en_name": "australian cattle dog",
+    "fullName": "pastor_boiadeiro",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pastor_boiadeiro.png",
+    "imageIpad": "/pastor_boiadeiro_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "boston terrier": {
+    "pt_name": "boston terrier",
+    "en_name": "boston terrier",
+    "fullName": "boston_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/boston_terrier.png",
+    "imageIpad": "/boston_terrier_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "boxer": {
+    "pt_name": "boxer",
+    "en_name": "boxer",
+    "fullName": "boxer",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/boxer.png",
+    "imageIpad": "/boxer_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "bull terrier": {
+    "pt_name": "bull terrier",
+    "en_name": "bull terrier",
+    "fullName": "bull_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/bull_terrier.png",
+    "imageIpad": "/bull_terrier_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "bulldog francês": {
+    "pt_name": "bulldog francês",
+    "en_name": "french bulldog",
+    "fullName": "bulldog_frances",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/bulldog_frances.png",
+    "imageIpad": "/bulldog_frances_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "bulldog inglês": {
+    "pt_name": "bulldog inglês",
+    "en_name": "english bulldog",
+    "fullName": "bulldog_ingles",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/bulldog_ingles.png",
+    "imageIpad": "/bulldog_ingles_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "cão de crista chinês": {
+    "pt_name": "cão de crista chinês",
+    "en_name": "chinese crested dog ",
+    "fullName": "cao_de_crista_chines",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/cao_de_crista_chines.png",
+    "imageIpad": "/cao_de_crista_chines_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "p"
+    ],
+    "sweater": [
+      "p",
+      "p"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "cane corso italiano": {
+    "pt_name": "cane corso italiano",
+    "en_name": "italian cane corso ",
+    "fullName": "cane_corso_italiano",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/cane_corso_italiano.png",
+    "imageIpad": "/cane_corso_italiano_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "-",
+      "-"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "cairn_terrier": {
+    "pt_name": "cairn terrier",
+    "en_name": "cairn terrier",
+    "fullName": "cairn_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/cairn_terrier.png",
+    "imageIpad": "/cairn_terrier_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "cavalier king charles": {
+    "pt_name": "cavalier king charles",
+    "en_name": "cavalier king charles",
+    "fullName": "cavalier_king_charles",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/cavalier_king_charles.png",
+    "imageIpad": "/cavalier_king_charles_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "chihuahua": {
+    "pt_name": "chihuahua",
+    "en_name": "chihuahua",
+    "fullName": "chihuahua",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/chihuahua.png",
+    "imageIpad": "/chihuahua_white.png",
+    "leash": [
+      "pp",
+      "xs"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "pp",
+      "xs"
+    ],
+    "air_mesh": [
+      "pp",
+      "xs"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "pp",
+      "xs"
+    ],
+    "sweater": [
+      "pp",
+      "xs"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "chow chow": {
+    "pt_name": "chow chow",
+    "en_name": "chow chow",
+    "fullName": "chow_chow",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/chow_chow.png",
+    "imageIpad": "/chow_chow_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "cocker spaniel": {
+    "pt_name": "cocker spaniel",
+    "en_name": "cocker spaniel",
+    "fullName": "cocker_spaniel",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/cocker_spaniel.png",
+    "imageIpad": "/cocker_spaniel_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "collie": {
+    "pt_name": "collie",
+    "en_name": "collie",
+    "fullName": "collie",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/collie.png",
+    "imageIpad": "/collie_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "welsh corgi": {
+    "pt_name": "corgi",
+    "en_name": "corgi",
+    "fullName": "corgi",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/corgi.png",
+    "imageIpad": "/corgi_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "coton de tulear": {
+    "pt_name": "coton de tulear",
+    "en_name": "coton de tulear",
+    "fullName": "coton_de_tulear",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/coton_de_tulear.png",
+    "imageIpad": "/coton_de_tulear_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "dálmata": {
+    "pt_name": "dálmata",
+    "en_name": "dalmatian",
+    "fullName": "dalmata",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/dalmata.png",
+    "imageIpad": "/dalmata_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "dashsund": {
+    "pt_name": "dachshund",
+    "en_name": "dachshund",
+    "fullName": "dachshund",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/dachshund.png",
+    "imageIpad": "/dachshund_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "dobermann": {
+    "pt_name": "dobermann",
+    "en_name": "dobermann",
+    "fullName": "doberman",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/doberman.png",
+    "imageIpad": "/doberman_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "dogo argentino": {
+    "pt_name": "dogo argentino",
+    "en_name": "argentine dogo",
+    "fullName": "dogo_argentino",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/dogo_argentino.png",
+    "imageIpad": "/dogo_argentino_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "dogue alemão": {
+    "pt_name": "dogue alemão",
+    "en_name": "great dane",
+    "fullName": "dogue_alemao",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/dogue_alemao.png",
+    "imageIpad": "/dogue_alemao_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "-",
+      "-"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "fox terrier": {
+    "pt_name": "fox terrier",
+    "en_name": "fox terrier",
+    "fullName": "fox_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/fox_terrier.png",
+    "imageIpad": "/fox_terrier_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "foxhound": {
+    "pt_name": "foxhound",
+    "en_name": "foxhound",
+    "fullName": "foxhound",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/foxhound.png",
+    "imageIpad": "/foxhound_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "galgo": {
+    "pt_name": "galgo",
+    "en_name": "greyhound",
+    "fullName": "galgo",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/galgo.png",
+    "imageIpad": "/galgo_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "golden retriever": {
+    "pt_name": "golden retriever",
+    "en_name": "golden retriever",
+    "fullName": "golden_retriever",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/golden_retriever.png",
+    "imageIpad": "/golden_retriever_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "griffon de bruxelas": {
+    "pt_name": "griffon de bruxelas",
+    "en_name": "brussels griffon",
+    "fullName": "griffon_bruxelas",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/griffon_bruxelas.png",
+    "imageIpad": "/griffon_bruxelas_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "pp",
+      "xs"
+    ],
+    "air_mesh": [
+      "pp",
+      "xs"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "husky siberiano": {
+    "pt_name": "husky siberiano",
+    "en_name": "siberian husky",
+    "fullName": "husky_siberiano",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/husky_siberiano.png",
+    "imageIpad": "/husky_siberiano_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "jack russel": {
+    "pt_name": "jack russell",
+    "en_name": "jack russell",
+    "fullName": "jack_russel",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/jack_russel.png",
+    "imageIpad": "/jack_russel_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "kuvasz": {
+    "pt_name": "kuvasz",
+    "en_name": "kuvasz",
+    "fullName": "kuvasz",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/kuvasz.png",
+    "imageIpad": "/kuvasz_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "labrador retriever": {
+    "pt_name": "labrador",
+    "en_name": "labrador retriever",
+    "fullName": "labrador_retriever",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/labrador_retriever.png",
+    "imageIpad": "/labrador_retriever_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "lhasa apso": {
+    "pt_name": "lhasa apso",
+    "en_name": "lhasa apso",
+    "fullName": "lhasa_apso",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/lhasa_apso.png",
+    "imageIpad": "/lhasa_apso_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "lulu da pomerânia": {
+    "pt_name": "lulu da pomerânia",
+    "en_name": "pomeranian",
+    "fullName": "lulu_da_pomerania",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/lulu_da_pomerania.png",
+    "imageIpad": "/lulu_da_pomerania_white.png",
+    "leash": [
+      "pp",
+      "xs"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "pp",
+      "xs"
+    ],
+    "air_mesh": [
+      "pp",
+      "xs"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "malamute-do-alasca": {
+    "pt_name": "malamute do alasca",
+    "en_name": "alaskan malamute",
+    "fullName": "malamute_do_alasca",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/malamute_do_alasca.png",
+    "imageIpad": "/malamute_do_alasca_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "maltês": {
+    "pt_name": "maltês",
+    "en_name": "maltese",
+    "fullName": "maltes",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/maltes.png",
+    "imageIpad": "/maltes_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "neapolitan_mastiff": {
+    "pt_name": "mastim napolitano",
+    "en_name": "neapolitan mastiff",
+    "fullName": "neapolitan_mastiff",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/neapolitan_mastiff.png",
+    "imageIpad": "/neapolitan_mastiff_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "g",
+      "l"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "new zealand huntaway": {
+    "pt_name": "pastor da nova zelândia",
+    "en_name": "new zealand huntaway",
+    "fullName": "new-zealand-huntaway",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/new-zealand-huntaway.png",
+    "imageIpad": "/new_zealand_huntaway_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "norfolk terrier": {
+    "pt_name": "norfolk terrier",
+    "en_name": "norfolk terrier",
+    "fullName": "norfolk_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/norfolk_terrier.png",
+    "imageIpad": "/norfolk_terrier_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "nova scotia d.t.r.": {
+    "pt_name": "nova scotia dtr",
+    "en_name": "nova scotia dtr",
+    "fullName": "nova_scotia_DTR",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/nova_scotia_DTR.png",
+    "imageIpad": "/nova_scotia_DTR_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "old english sheepdog": {
+    "pt_name": "pastor inglês",
+    "en_name": "old english sheepdog",
+    "fullName": "pastor_ingles_antigo",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pastor_ingles_antigo.png",
+    "imageIpad": "/pastor_ingles_antigo_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "outro": {
+    "pt_name": "outro",
+    "en_name": "other",
+    "fullName": "outro",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/outro.png",
+    "imageIpad": "/outro_white.png",
+    "leash": [
+      "-",
+      "-"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "-",
+      "-"
+    ],
+    "leash_ruff": [
+      "-",
+      "-"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "-",
+      "-"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "australian shepard": {
+    "pt_name": "pastor australiano",
+    "en_name": "australian shepherd",
+    "fullName": "australian_shepherd",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/australian_shepherd.png",
+    "imageIpad": "/australian_shepherd_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "pastor alemão": {
+    "pt_name": "pastor alemão",
+    "en_name": "german shepherd",
+    "fullName": "pastor_alemao",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pastor_alemao.png",
+    "imageIpad": "/pastor_alemao_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "pastor belga": {
+    "pt_name": "pastor belga",
+    "en_name": "belgian shepherd",
+    "fullName": "pastor_belga",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pastor_belga.png",
+    "imageIpad": "/pastor_belga_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "pastor branco suiço": {
+    "pt_name": "pastor branco suiço",
+    "en_name": "white shepherd",
+    "fullName": "pastor_branco_suico",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pastor_branco_suico.png",
+    "imageIpad": "/pastor_branco_suico_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "pastor de shetland": {
+    "pt_name": "pastor de shetland",
+    "en_name": "shetland shepherd",
+    "fullName": "pastor_de_shetland",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pastor_de_shetland.png",
+    "imageIpad": "/pastor_de_shetland_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "pequinês": {
+    "pt_name": "pequinês",
+    "en_name": "pequinese",
+    "fullName": "pequines",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pequines.png",
+    "imageIpad": "/pequines_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "pointer": {
+    "pt_name": "perdigueiro",
+    "en_name": "pointer",
+    "fullName": "perdigueiro",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/perdigueiro.png",
+    "imageIpad": "/perdigueiro_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "-",
+      "-"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "english_pointer": {
+    "pt_name": "pointer inglês",
+    "en_name": "english pointer",
+    "fullName": "english_pointer",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/english_pointer.png",
+    "imageIpad": "/english_pointer_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "g",
+      "l"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "pinscher": {
+    "pt_name": "pinscher",
+    "en_name": "pinscher",
+    "fullName": "pinscher",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pinscher.png",
+    "imageIpad": "/pinscher_white.png",
+    "leash": [
+      "pp",
+      "xs"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "pp",
+      "xs"
+    ],
+    "air_mesh": [
+      "pp",
+      "xs"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "pp",
+      "xs"
+    ],
+    "sweater": [
+      "pp",
+      "xs"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "pitbull": {
+    "pt_name": "pitbull",
+    "en_name": "american pitbull terrier",
+    "fullName": "pitbull",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pitbull.png",
+    "imageIpad": "/pitbull_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "portuguese_podengo": {
+    "pt_name": "podengo português",
+    "en_name": "portuguese podengo",
+    "fullName": "portuguese_podengo",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/portuguese_podengo.png",
+    "imageIpad": "/portuguese_podengo_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "poodle": {
+    "pt_name": "poodle",
+    "en_name": "poodle",
+    "fullName": "poodle",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/poodle.png",
+    "imageIpad": "/poodle_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "pug": {
+    "pt_name": "pug",
+    "en_name": "pug",
+    "fullName": "pug",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/pug.png",
+    "imageIpad": "/pug_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "rhodesian ridgeback": {
+    "pt_name": "leão da rodésia",
+    "en_name": "rhodesian ridgeback",
+    "fullName": "leao_da_rodesia",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/leao_da_rodesia.png",
+    "imageIpad": "/leao_da_rodesia_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "rottweiler": {
+    "pt_name": "rottweiler",
+    "en_name": "rottweiler",
+    "fullName": "rottweiler",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/rottweiler.png",
+    "imageIpad": "/rottweiler_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "samoieda": {
+    "pt_name": "samoieda",
+    "en_name": "samoieda",
+    "fullName": "samoieda",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/samoieda.png",
+    "imageIpad": "/samoieda_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "-",
+      "-"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "5",
+      "5"
+    ]
+  },
+  "são bernardo": {
+    "pt_name": "são bernardo",
+    "en_name": "saint bernard",
+    "fullName": "sao_bernardo",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/sao_bernardo.png",
+    "imageIpad": "/sao_bernardo_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "-",
+      "-"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "-",
+      "-"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "schanuzer": {
+    "pt_name": "schnauzer",
+    "en_name": "schnauzer",
+    "fullName": "schnauzer",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/schnauzer.png",
+    "imageIpad": "/schnauzer_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "scottish terrier": {
+    "pt_name": "scottish terrier",
+    "en_name": "scottish terrier",
+    "fullName": "scottish_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/scottish_terrier.png",
+    "imageIpad": "/scottish_terrier_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "setter irlandés": {
+    "pt_name": "setter irlandês",
+    "en_name": "irish red setter",
+    "fullName": "setter_irlandes",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/setter_irlandes.png",
+    "imageIpad": "/setter_irlandes_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "american staffordshire": {
+    "pt_name": "staffordshire",
+    "en_name": "american staffordshire terrier",
+    "fullName": "american_staffordshire_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/american_staffordshire_terrier.png",
+    "imageIpad": "/american_staffordshire_terrier_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "staff bull terrier": {
+    "pt_name": "staffordshire bull terrier",
+    "en_name": "staffordshire bull terrier",
+    "fullName": "staffordshire_bull_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/staffordshire_bull_terrier.png",
+    "imageIpad": "/staffordshire_bull_terrier_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "shar-pei": {
+    "pt_name": "shar pei",
+    "en_name": "shar pei",
+    "fullName": "shar_pei",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/shar_pei.png",
+    "imageIpad": "/shar_pei_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "3",
+      "3"
+    ]
+  },
+  "shih-tzu": {
+    "pt_name": "shih tzu",
+    "en_name": "shih tzu",
+    "fullName": "shih_tzu",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/shih_tzu.png",
+    "imageIpad": "/shih_tzu_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "shiba inu": {
+    "pt_name": "shiba inu",
+    "en_name": "shiba inu",
+    "fullName": "shiba_inu",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/shiba_inu.png",
+    "imageIpad": "/shiba_inu_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "g",
+      "l"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "spaniel bretão": {
+    "pt_name": "spaniel bretão",
+    "en_name": "french brittany",
+    "fullName": "spaniel_bretao",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/spaniel_bretao.png",
+    "imageIpad": "/spaniel_bretao_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "p"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "spitz alemão": {
+    "pt_name": "spitz alemão",
+    "en_name": "german spitz",
+    "fullName": "spitz_alemao",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/spitz_alemao.png",
+    "imageIpad": "/spitz_alemao_white.png",
+    "leash": [
+      "pp",
+      "xs"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "pp",
+      "xs"
+    ],
+    "air_mesh": [
+      "pp",
+      "xs"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  },
+  "spitz japonês": {
+    "pt_name": "spitz japonês",
+    "en_name": "japanese spitz",
+    "fullName": "spitz_japones",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/spitz_japones.png",
+    "imageIpad": "/spitz_japones_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "teckel": {
+    "pt_name": "teckel",
+    "en_name": "teckel",
+    "fullName": "teckel",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/teckel.png",
+    "imageIpad": "/teckel_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "terra-nova": {
+    "pt_name": "terra-nova",
+    "en_name": "newfoundland",
+    "fullName": "terra_nova",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/terra_nova.png",
+    "imageIpad": "/terra_nova_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "g",
+      "l"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "g",
+      "l"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "-",
+      "-"
+    ]
+  },
+  "terrier brasileiro": {
+    "pt_name": "terrier brasileiro",
+    "en_name": "brazilian terrier",
+    "fullName": "terrier_brasileiro",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/terrier_brasileiro.png",
+    "imageIpad": "/terrier_brasileiro_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "terrier tibetano": {
+    "pt_name": "terrier tibetano",
+    "en_name": "tibetan terrier",
+    "fullName": "terrier_tibetano",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/terrier_tibetano.png",
+    "imageIpad": "/terrier_tibetano_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "m",
+      "m"
+    ],
+    "air_mesh": [
+      "m",
+      "m"
+    ],
+    "soft_walk": [
+      "p",
+      "s"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "vira-lata": {
+    "pt_name": "Vira-lata",
+    "en_name": "mutt",
+    "fullName": "vira-lata",
+    "info": "Você tem um Vira-lata? Irado! Como são únicos e exclusivos, selecione a raça que tenha o porte mais parecido com ele para saber os melhores tamanhos dos produtos."
+  },
+  "vizsla": {
+    "pt_name": "vizsla",
+    "en_name": "vizsla",
+    "fullName": "vizsla",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/vizsla.png",
+    "imageIpad": "/vizsla_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "g",
+      "l"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "weimaraner": {
+    "pt_name": "weimaraner",
+    "en_name": "weimaraner",
+    "fullName": "weimaraner",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/weimaraner.png",
+    "imageIpad": "/weimaraner_white.png",
+    "leash": [
+      "g",
+      "l"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "m",
+      "m"
+    ],
+    "leash_ruff": [
+      "g",
+      "l"
+    ],
+    "obedience": [
+      "m",
+      "m"
+    ],
+    "stepin": [
+      "g",
+      "l"
+    ],
+    "meshplus": [
+      "g",
+      "l"
+    ],
+    "air_mesh": [
+      "g",
+      "l"
+    ],
+    "soft_walk": [
+      "m",
+      "m"
+    ],
+    "t_shirt": [
+      "gg",
+      "xl"
+    ],
+    "sweater": [
+      "-",
+      "-"
+    ],
+    "fly_harness": [
+      "4",
+      "4"
+    ]
+  },
+  "west highland": {
+    "pt_name": "west highland terrier",
+    "en_name": "west highland terrier",
+    "fullName": "west_highland_terrier",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/west_highland_terrier.png",
+    "imageIpad": "/west_highland_terrier_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "p",
+      "s"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "m",
+      "m"
+    ],
+    "meshplus": [
+      "p",
+      "s"
+    ],
+    "air_mesh": [
+      "p",
+      "s"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "whippet": {
+    "pt_name": "whippet",
+    "en_name": "whippet",
+    "fullName": "whippet",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/whippet.png",
+    "imageIpad": "/whippet_white.png",
+    "leash": [
+      "p",
+      "s"
+    ],
+    "air_leash": [
+      "u",
+      "u"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "-",
+      "-"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "-",
+      "-"
+    ],
+    "air_mesh": [
+      "-",
+      "-"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "m",
+      "m"
+    ],
+    "sweater": [
+      "m",
+      "m"
+    ],
+    "fly_harness": [
+      "2",
+      "2"
+    ]
+  },
+  "yorkshire": {
+    "pt_name": "yorkshire",
+    "en_name": "yorkshire",
+    "fullName": "yorkshire",
+    "image": "https://d17lu9slax0fqq.cloudfront.net/athena/images/yorkshire.png",
+    "imageIpad": "/yorkshire_white.png",
+    "leash": [
+      "pp",
+      "xs"
+    ],
+    "air_leash": [
+      "-",
+      "-"
+    ],
+    "collar": [
+      "pp",
+      "xs"
+    ],
+    "leash_ruff": [
+      "p",
+      "s"
+    ],
+    "obedience": [
+      "p",
+      "s"
+    ],
+    "stepin": [
+      "p",
+      "s"
+    ],
+    "meshplus": [
+      "pp",
+      "xs"
+    ],
+    "air_mesh": [
+      "pp",
+      "xs"
+    ],
+    "soft_walk": [
+      "-",
+      "-"
+    ],
+    "t_shirt": [
+      "p",
+      "s"
+    ],
+    "sweater": [
+      "p",
+      "s"
+    ],
+    "fly_harness": [
+      "1",
+      "1"
+    ]
+  }
+}
