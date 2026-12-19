@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Provador inteligente · Qual é o tamanho do seu cão?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <header class="topo">
+    <span class="marca">provador<span class="ponto">.</span>dog</span>
+    <span class="tag">MVP acadêmico · recomendação de tamanho para produtos Zee.Dog</span>
+  </header>
+
+  <main class="grade">
+    <section class="cartao form-cartao" aria-labelledby="t-form">
+      <h1 id="t-form">Qual tamanho serve no seu cão?</h1>
+      <p class="sub">Escolha a raça para preencher as medidas médias. Se você mediu o seu cão com fita métrica, ajuste os valores: a recomendação fica bem mais precisa.</p>
+
+      <form id="form" novalidate>
+        <label class="campo">
+          <span>Raça</span>
+          <select id="raca" required>
+            <option value="">Carregando raças…</option>
+          </select>
+        </label>
+
+        <fieldset class="produtos">
+          <legend>Produto</legend>
+          <div id="lista-produtos" class="chips" role="radiogroup"></div>
+        </fieldset>
+
+        <fieldset class="medidas">
+          <legend>Medidas do cão <small>(sem folga; o sistema já soma +2 cm)</small></legend>
+          <div class="medidas-grade">
+            <label class="campo"><span>Pescoço (cm)</span><input id="pescoco_cm" type="number" step="any" min="10" max="100" required></label>
+            <label class="campo"><span>Tórax (cm)</span><input id="torax_cm" type="number" step="any" min="15" max="150" required></label>
+            <label class="campo"><span>Costas (cm)</span><input id="comprimento_cm" type="number" step="any" min="10" max="120" required></label>
+            <label class="campo"><span>Altura (cm)</span><input id="altura_cm" type="number" step="any" min="10" max="110" required></label>
+            <label class="campo"><span>Peso (kg)</span><input id="peso_kg" type="number" step="any" min="0.5" max="120" required></label>
+          </div>
+          <p id="faixa-raca" class="dica" aria-live="polite"></p>
+        </fieldset>
+
+        <button id="botao" type="submit">Recomendar tamanho</button>
+        <p id="erro" class="erro" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="cartao resultado" id="resultado" aria-live="polite" hidden>
+      <p class="rotulo">Tamanho recomendado</p>
+      <p class="produto-nome" id="r-produto"></p>
+      <div class="selo"><span id="r-tamanho">M</span></div>
+
+      <div class="confianca">
+        <div class="confianca-topo"><span>Confiança do modelo</span><strong id="r-confianca"></strong></div>
+        <div class="barra"><div id="r-barra"></div></div>
+      </div>
+
+      <p id="r-aviso" class="aviso" hidden></p>
+
+      <div class="comparativo" id="r-comparativo">
+        <div><span class="mini">Este app</span><strong id="c-app">–</strong></div>
+        <div><span class="mini">Site Zee.Dog (por raça)</span><strong id="c-site">–</strong></div>
+        <p id="c-status" class="c-status"></p>
+      </div>
+
+      <h2>Faixas deste tamanho</h2>
+      <ul id="r-faixas" class="faixas"></ul>
+
+      <h2>Probabilidade por tamanho</h2>
+      <div id="r-probs" class="probs"></div>
+
+      <p class="rodape-res">Medidas avaliadas com folga de conforto de <strong id="r-folga"></strong>. Em caso de dúvida entre dois tamanhos, o sistema escolhe o que acomoda todas as medidas com mais conforto.</p>
+    </section>
+
+    <aside class="cartao como" id="como">
+      <h2>Como medir</h2>
+      <ol>
+        <li><strong>Pescoço:</strong> na base do pescoço, onde a coleira fica.</li>
+        <li><strong>Tórax:</strong> na parte mais larga, logo atrás das patas dianteiras.</li>
+        <li><strong>Costas:</strong> da base do pescoço até a base da cauda.</li>
+        <li><strong>Altura:</strong> do chão até a cernelha (topo dos ombros).</li>
+      </ol>
+      <p class="privacidade">🔒 Não pedimos nenhum dado seu: só as medidas do cão, que não são armazenadas.</p>
+    </aside>
+  </main>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
