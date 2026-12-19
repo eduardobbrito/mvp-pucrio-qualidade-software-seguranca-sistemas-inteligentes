@@ -1,0 +1,9 @@
+# Python 3.9 a 3.12 (testei com o Python 3.9.25)
+# Exportei o modelo_zeedog.pkl com scikit-learn 1.6.1: use a mesma versão para carregá-lo.
+scikit-learn==1.6.1
+numpy==1.26.4
+pandas==2.2.3
+joblib==1.4.2
+flask==3.1.0
+pytest==8.3.5
+matplotlib==3.9.4
