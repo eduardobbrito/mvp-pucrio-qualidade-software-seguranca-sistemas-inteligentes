@@ -1,0 +1,234 @@
+raca_site,raca_tarigs,produto,certeza_mapeamento,tamanho_site,tamanho_app,tamanho_regra,igual,diferenca_tamanhos,direcao,peso_kg,altura_cm,pescoco_cm,comprimento_cm,torax_cm
+basset hound,Basset Hound,coleira,certo,M,M,M,True,0,igual,24.0,33.0,46.0,67.5,62.5
+basset hound,Basset Hound,peitoral_airmesh,certo,M,G,G,False,1,app maior,24.0,33.0,46.0,67.5,62.5
+basset hound,Basset Hound,peitoral_flyharness,certo,3,3,3,True,0,igual,24.0,33.0,46.0,67.5,62.5
+basset hound,Basset Hound,peitoral_airmesh_ajustavel,provável,M,G,G,False,1,app maior,24.0,33.0,46.0,67.5,62.5
+basset hound,Basset Hound,peitoral_antipuxao,provável,M,G,G,False,1,app maior,24.0,33.0,46.0,67.5,62.5
+beagle,Beagle,coleira,certo,M,M,M,True,0,igual,14.0,37.0,42.5,45.0,47.5
+beagle,Beagle,peitoral_airmesh,certo,M,M,M,True,0,igual,14.0,37.0,42.5,45.0,47.5
+beagle,Beagle,peitoral_softerwalk,certo,P,M,M,False,1,app maior,14.0,37.0,42.5,45.0,47.5
+beagle,Beagle,peitoral_flyharness,certo,2,2,2,True,0,igual,14.0,37.0,42.5,45.0,47.5
+beagle,Beagle,peitoral_airmesh_ajustavel,provável,M,M,M,True,0,igual,14.0,37.0,42.5,45.0,47.5
+beagle,Beagle,peitoral_antipuxao,provável,M,P,P,False,1,app menor,14.0,37.0,42.5,45.0,47.5
+bearded collie,Bearded Collie,coleira,certo,M,M,M,True,0,igual,24.0,53.5,45.0,52.5,62.5
+bearded collie,Bearded Collie,peitoral_airmesh,certo,G,G,G,True,0,igual,24.0,53.5,45.0,52.5,62.5
+bearded collie,Bearded Collie,peitoral_softerwalk,certo,M,M,M,True,0,igual,24.0,53.5,45.0,52.5,62.5
+bearded collie,Bearded Collie,peitoral_flyharness,certo,3,3,3,True,0,igual,24.0,53.5,45.0,52.5,62.5
+bearded collie,Bearded Collie,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,24.0,53.5,45.0,52.5,62.5
+bearded collie,Bearded Collie,peitoral_antipuxao,provável,M,G,G,False,1,app maior,24.0,53.5,45.0,52.5,62.5
+bernese,Bernese Mountain Dog,coleira,certo,G,G,G,True,0,igual,40.0,66.0,52.5,70.0,100.0
+bernese,Bernese Mountain Dog,peitoral_airmesh,certo,G,G,G,True,0,igual,40.0,66.0,52.5,70.0,100.0
+bernese,Bernese Mountain Dog,peitoral_softerwalk,certo,G,G,G,True,0,igual,40.0,66.0,52.5,70.0,100.0
+bernese,Bernese Mountain Dog,peitoral_flyharness,certo,5,5,5,True,0,igual,40.0,66.0,52.5,70.0,100.0
+bernese,Bernese Mountain Dog,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,40.0,66.0,52.5,70.0,100.0
+bichon havanês,Havanese,coleira,certo,P,PP,PP,False,1,app menor,5.5,25.0,22.5,22.5,35.0
+bichon havanês,Havanese,peitoral_airmesh,certo,M,P,P,False,1,app menor,5.5,25.0,22.5,22.5,35.0
+bichon havanês,Havanese,peitoral_flyharness,certo,1,1,1,True,0,igual,5.5,25.0,22.5,22.5,35.0
+bichon havanês,Havanese,peitoral_airmesh_ajustavel,provável,M,PP,PP,False,2,app menor,5.5,25.0,22.5,22.5,35.0
+bichon havanês,Havanese,peitoral_antipuxao,provável,P,P,P,True,0,igual,5.5,25.0,22.5,22.5,35.0
+border collie,Border Collie,coleira,certo,M,G,G,False,1,app maior,16.0,51.0,62.5,50.0,80.0
+border collie,Border Collie,peitoral_airmesh,certo,G,G,G,True,0,igual,16.0,51.0,62.5,50.0,80.0
+border collie,Border Collie,peitoral_softerwalk,certo,M,G,G,False,1,app maior,16.0,51.0,62.5,50.0,80.0
+border collie,Border Collie,peitoral_flyharness,certo,3,5,5,False,2,app maior,16.0,51.0,62.5,50.0,80.0
+border collie,Border Collie,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,16.0,51.0,62.5,50.0,80.0
+border collie,Border Collie,peitoral_antipuxao,provável,M,G,G,False,1,app maior,16.0,51.0,62.5,50.0,80.0
+boxer,Boxer,coleira,certo,G,G,G,True,0,igual,27.5,58.0,50.0,55.0,90.0
+boxer,Boxer,peitoral_airmesh,certo,G,G,G,True,0,igual,27.5,58.0,50.0,55.0,90.0
+boxer,Boxer,peitoral_softerwalk,certo,G,G,G,True,0,igual,27.5,58.0,50.0,55.0,90.0
+boxer,Boxer,peitoral_flyharness,certo,4,5,5,False,1,app maior,27.5,58.0,50.0,55.0,90.0
+boxer,Boxer,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,27.5,58.0,50.0,55.0,90.0
+bull terrier,Bull Terrier,coleira,certo,G,G,G,True,0,igual,25.0,47.5,52.5,60.0,62.5
+bull terrier,Bull Terrier,peitoral_airmesh,certo,G,G,G,True,0,igual,25.0,47.5,52.5,60.0,62.5
+bull terrier,Bull Terrier,peitoral_softerwalk,certo,M,M,M,True,0,igual,25.0,47.5,52.5,60.0,62.5
+bull terrier,Bull Terrier,peitoral_flyharness,certo,3,3,3,True,0,igual,25.0,47.5,52.5,60.0,62.5
+bull terrier,Bull Terrier,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,25.0,47.5,52.5,60.0,62.5
+bulldog francês,French Bulldog,coleira,certo,M,P,P,False,1,app menor,11.0,29.5,35.0,37.5,55.0
+bulldog francês,French Bulldog,peitoral_airmesh,certo,M,M,M,True,0,igual,11.0,29.5,35.0,37.5,55.0
+bulldog francês,French Bulldog,peitoral_softerwalk,certo,P,M,M,False,1,app maior,11.0,29.5,35.0,37.5,55.0
+bulldog francês,French Bulldog,peitoral_flyharness,certo,2,2,2,True,0,igual,11.0,29.5,35.0,37.5,55.0
+bulldog francês,French Bulldog,peitoral_airmesh_ajustavel,provável,M,M,M,True,0,igual,11.0,29.5,35.0,37.5,55.0
+bulldog francês,French Bulldog,peitoral_antipuxao,provável,M,P,P,False,1,app menor,11.0,29.5,35.0,37.5,55.0
+cairn_terrier,Cairn Terrier,coleira,certo,P,M,M,False,1,app maior,6.8,28.5,39.5,41.0,42.5
+cairn_terrier,Cairn Terrier,peitoral_airmesh,certo,P,M,M,False,1,app maior,6.8,28.5,39.5,41.0,42.5
+cairn_terrier,Cairn Terrier,peitoral_airmesh_ajustavel,provável,P,M,M,False,1,app maior,6.8,28.5,39.5,41.0,42.5
+cairn_terrier,Cairn Terrier,peitoral_antipuxao,provável,P,P,P,True,0,igual,6.8,28.5,39.5,41.0,42.5
+chihuahua,Chihuahua,coleira,certo,PP,PP,PP,True,0,igual,2.0,17.4,28.5,25.0,32.5
+chihuahua,Chihuahua,peitoral_airmesh,certo,PP,P,P,False,1,app maior,2.0,17.4,28.5,25.0,32.5
+chihuahua,Chihuahua,peitoral_airmesh_ajustavel,provável,PP,P,P,False,1,app maior,2.0,17.4,28.5,25.0,32.5
+chihuahua,Chihuahua,peitoral_antipuxao,provável,P,P,P,True,0,igual,2.0,17.4,28.5,25.0,32.5
+chow chow,Chow Chow,coleira,certo,G,G,G,True,0,igual,24.0,47.5,57.5,47.5,80.0
+chow chow,Chow Chow,peitoral_airmesh,certo,G,G,G,True,0,igual,24.0,47.5,57.5,47.5,80.0
+chow chow,Chow Chow,peitoral_softerwalk,certo,M,G,G,False,1,app maior,24.0,47.5,57.5,47.5,80.0
+chow chow,Chow Chow,peitoral_flyharness,certo,4,5,5,False,1,app maior,24.0,47.5,57.5,47.5,80.0
+chow chow,Chow Chow,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,24.0,47.5,57.5,47.5,80.0
+cocker spaniel,Cocker Spaniel,coleira,certo,M,M,M,True,0,igual,13.8,39.5,42.5,44.5,52.5
+cocker spaniel,Cocker Spaniel,peitoral_airmesh,certo,M,M,M,True,0,igual,13.8,39.5,42.5,44.5,52.5
+cocker spaniel,Cocker Spaniel,peitoral_softerwalk,certo,P,M,M,False,1,app maior,13.8,39.5,42.5,44.5,52.5
+cocker spaniel,Cocker Spaniel,peitoral_flyharness,certo,2,2,2,True,0,igual,13.8,39.5,42.5,44.5,52.5
+cocker spaniel,Cocker Spaniel,peitoral_airmesh_ajustavel,provável,M,M,M,True,0,igual,13.8,39.5,42.5,44.5,52.5
+cocker spaniel,Cocker Spaniel,peitoral_antipuxao,provável,M,P,P,False,1,app menor,13.8,39.5,42.5,44.5,52.5
+collie,Collie,coleira,certo,M,M,M,True,0,igual,24.0,56.0,42.5,55.0,80.0
+collie,Collie,peitoral_airmesh,certo,G,G,G,True,0,igual,24.0,56.0,42.5,55.0,80.0
+collie,Collie,peitoral_softerwalk,certo,M,G,G,False,1,app maior,24.0,56.0,42.5,55.0,80.0
+collie,Collie,peitoral_flyharness,certo,3,5,5,False,2,app maior,24.0,56.0,42.5,55.0,80.0
+collie,Collie,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,24.0,56.0,42.5,55.0,80.0
+collie,Collie,peitoral_antipuxao,provável,M,G,G,False,1,app maior,24.0,56.0,42.5,55.0,80.0
+dálmata,Dalmatian,coleira,certo,G,M,M,False,1,app menor,28.0,57.0,45.0,70.0,75.0
+dálmata,Dalmatian,peitoral_airmesh,certo,G,G,G,True,0,igual,28.0,57.0,45.0,70.0,75.0
+dálmata,Dalmatian,peitoral_softerwalk,certo,M,G,G,False,1,app maior,28.0,57.0,45.0,70.0,75.0
+dálmata,Dalmatian,peitoral_flyharness,certo,3,4,4,False,1,app maior,28.0,57.0,45.0,70.0,75.0
+dálmata,Dalmatian,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,28.0,57.0,45.0,70.0,75.0
+dashsund,Dachshund,coleira,certo,P,P,P,True,0,igual,7.0,20.5,35.0,37.5,42.5
+dashsund,Dachshund,peitoral_airmesh,certo,P,M,M,False,1,app maior,7.0,20.5,35.0,37.5,42.5
+dashsund,Dachshund,peitoral_flyharness,certo,1,2,2,False,1,app maior,7.0,20.5,35.0,37.5,42.5
+dashsund,Dachshund,peitoral_airmesh_ajustavel,provável,P,P,P,True,0,igual,7.0,20.5,35.0,37.5,42.5
+dashsund,Dachshund,peitoral_antipuxao,provável,P,P,P,True,0,igual,7.0,20.5,35.0,37.5,42.5
+dobermann,Doberman,coleira,certo,M,G,G,False,1,app maior,36.0,66.5,50.0,65.0,90.0
+dobermann,Doberman,peitoral_airmesh,certo,G,G,G,True,0,igual,36.0,66.5,50.0,65.0,90.0
+dobermann,Doberman,peitoral_softerwalk,certo,M,G,G,False,1,app maior,36.0,66.5,50.0,65.0,90.0
+dobermann,Doberman,peitoral_flyharness,certo,5,5,5,True,0,igual,36.0,66.5,50.0,65.0,90.0
+dobermann,Doberman,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,36.0,66.5,50.0,65.0,90.0
+dobermann,Doberman,peitoral_antipuxao,provável,M,G,G,False,1,app maior,36.0,66.5,50.0,65.0,90.0
+dogue alemão,Great Dane,coleira,certo,G,G,G,True,0,igual,67.5,76.0,67.5,70.0,100.0
+dogue alemão,Great Dane,peitoral_softerwalk,certo,G,G,G,True,0,igual,67.5,76.0,67.5,70.0,100.0
+fox terrier,Fox Terrier,coleira,certo,P,M,M,False,1,app maior,7.8,37.0,42.5,41.5,52.5
+fox terrier,Fox Terrier,peitoral_airmesh,certo,P,M,M,False,1,app maior,7.8,37.0,42.5,41.5,52.5
+fox terrier,Fox Terrier,peitoral_flyharness,certo,2,2,2,True,0,igual,7.8,37.0,42.5,41.5,52.5
+fox terrier,Fox Terrier,peitoral_airmesh_ajustavel,provável,P,M,M,False,1,app maior,7.8,37.0,42.5,41.5,52.5
+fox terrier,Fox Terrier,peitoral_antipuxao,provável,P,P,P,True,0,igual,7.8,37.0,42.5,41.5,52.5
+golden retriever,Golden Retriever,coleira,certo,G,G,G,True,0,igual,32.0,56.0,49.0,60.0,90.0
+golden retriever,Golden Retriever,peitoral_airmesh,certo,G,G,G,True,0,igual,32.0,56.0,49.0,60.0,90.0
+golden retriever,Golden Retriever,peitoral_softerwalk,certo,G,G,G,True,0,igual,32.0,56.0,49.0,60.0,90.0
+golden retriever,Golden Retriever,peitoral_flyharness,certo,4,5,5,False,1,app maior,32.0,56.0,49.0,60.0,90.0
+golden retriever,Golden Retriever,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,32.0,56.0,49.0,60.0,90.0
+husky siberiano,Siberian Husky,coleira,certo,G,G,M,True,0,igual,22.0,55.5,47.5,65.0,90.0
+husky siberiano,Siberian Husky,peitoral_airmesh,certo,G,G,G,True,0,igual,22.0,55.5,47.5,65.0,90.0
+husky siberiano,Siberian Husky,peitoral_softerwalk,certo,M,G,G,False,1,app maior,22.0,55.5,47.5,65.0,90.0
+husky siberiano,Siberian Husky,peitoral_flyharness,certo,4,5,5,False,1,app maior,22.0,55.5,47.5,65.0,90.0
+husky siberiano,Siberian Husky,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,22.0,55.5,47.5,65.0,90.0
+jack russel,Jack Russell Terrier,coleira,certo,P,PP,PP,False,1,app menor,6.5,31.5,30.0,35.0,47.5
+jack russel,Jack Russell Terrier,peitoral_airmesh,certo,P,M,M,False,1,app maior,6.5,31.5,30.0,35.0,47.5
+jack russel,Jack Russell Terrier,peitoral_flyharness,certo,1,2,2,False,1,app maior,6.5,31.5,30.0,35.0,47.5
+jack russel,Jack Russell Terrier,peitoral_airmesh_ajustavel,provável,P,P,P,True,0,igual,6.5,31.5,30.0,35.0,47.5
+jack russel,Jack Russell Terrier,peitoral_antipuxao,provável,P,P,P,True,0,igual,6.5,31.5,30.0,35.0,47.5
+labrador retriever,Labrador Retriever,coleira,certo,G,G,G,True,0,igual,31.5,55.5,52.5,57.5,90.0
+labrador retriever,Labrador Retriever,peitoral_airmesh,certo,G,G,G,True,0,igual,31.5,55.5,52.5,57.5,90.0
+labrador retriever,Labrador Retriever,peitoral_softerwalk,certo,G,G,G,True,0,igual,31.5,55.5,52.5,57.5,90.0
+labrador retriever,Labrador Retriever,peitoral_flyharness,certo,4,5,5,False,1,app maior,31.5,55.5,52.5,57.5,90.0
+labrador retriever,Labrador Retriever,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,31.5,55.5,52.5,57.5,90.0
+lhasa apso,Lhasa Apso,coleira,certo,P,M,M,False,1,app maior,6.0,26.0,39.5,38.5,46.7
+lhasa apso,Lhasa Apso,peitoral_airmesh,certo,P,M,M,False,1,app maior,6.0,26.0,39.5,38.5,46.7
+lhasa apso,Lhasa Apso,peitoral_flyharness,certo,1,2,2,False,1,app maior,6.0,26.0,39.5,38.5,46.7
+lhasa apso,Lhasa Apso,peitoral_airmesh_ajustavel,provável,P,M,M,False,1,app maior,6.0,26.0,39.5,38.5,46.7
+lhasa apso,Lhasa Apso,peitoral_antipuxao,provável,P,P,P,True,0,igual,6.0,26.0,39.5,38.5,46.7
+lulu da pomerânia,Pomeranian,coleira,certo,PP,PP,PP,True,0,igual,3.0,24.0,30.0,35.0,42.5
+lulu da pomerânia,Pomeranian,peitoral_airmesh,certo,PP,P,M,False,1,app maior,3.0,24.0,30.0,35.0,42.5
+lulu da pomerânia,Pomeranian,peitoral_flyharness,certo,1,1,2,True,0,igual,3.0,24.0,30.0,35.0,42.5
+lulu da pomerânia,Pomeranian,peitoral_airmesh_ajustavel,provável,PP,P,P,False,1,app maior,3.0,24.0,30.0,35.0,42.5
+lulu da pomerânia,Pomeranian,peitoral_antipuxao,provável,P,P,P,True,0,igual,3.0,24.0,30.0,35.0,42.5
+maltês,Maltese,coleira,certo,P,P,P,True,0,igual,3.5,22.5,32.5,34.0,37.5
+maltês,Maltese,peitoral_airmesh,certo,P,M,M,False,1,app maior,3.5,22.5,32.5,34.0,37.5
+maltês,Maltese,peitoral_flyharness,certo,1,1,1,True,0,igual,3.5,22.5,32.5,34.0,37.5
+maltês,Maltese,peitoral_airmesh_ajustavel,provável,P,P,P,True,0,igual,3.5,22.5,32.5,34.0,37.5
+maltês,Maltese,peitoral_antipuxao,provável,P,P,P,True,0,igual,3.5,22.5,32.5,34.0,37.5
+old english sheepdog,Old English Sheepdog,coleira,certo,G,G,G,True,0,igual,32.5,60.0,52.5,62.5,83.6
+old english sheepdog,Old English Sheepdog,peitoral_softerwalk,certo,G,G,G,True,0,igual,32.5,60.0,52.5,62.5,83.6
+old english sheepdog,Old English Sheepdog,peitoral_flyharness,certo,5,5,5,True,0,igual,32.5,60.0,52.5,62.5,83.6
+australian shepard,Australian Shepherd,coleira,certo,M,M,M,True,0,igual,24.0,52.0,42.0,55.0,72.5
+australian shepard,Australian Shepherd,peitoral_airmesh,certo,G,G,G,True,0,igual,24.0,52.0,42.0,55.0,72.5
+australian shepard,Australian Shepherd,peitoral_softerwalk,certo,M,M,G,True,0,igual,24.0,52.0,42.0,55.0,72.5
+australian shepard,Australian Shepherd,peitoral_flyharness,certo,3,4,4,False,1,app maior,24.0,52.0,42.0,55.0,72.5
+australian shepard,Australian Shepherd,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,24.0,52.0,42.0,55.0,72.5
+australian shepard,Australian Shepherd,peitoral_antipuxao,provável,M,G,G,False,1,app maior,24.0,52.0,42.0,55.0,72.5
+pastor alemão,German Shepherd,coleira,certo,G,G,G,True,0,igual,35.0,60.0,60.0,70.0,100.0
+pastor alemão,German Shepherd,peitoral_airmesh,certo,G,G,G,True,0,igual,35.0,60.0,60.0,70.0,100.0
+pastor alemão,German Shepherd,peitoral_softerwalk,certo,G,G,G,True,0,igual,35.0,60.0,60.0,70.0,100.0
+pastor alemão,German Shepherd,peitoral_flyharness,certo,4,5,5,False,1,app maior,35.0,60.0,60.0,70.0,100.0
+pastor alemão,German Shepherd,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,35.0,60.0,60.0,70.0,100.0
+pastor de shetland,Shetland Sheepdog,coleira,certo,P,M,M,False,1,app maior,9.0,37.0,42.5,45.0,52.5
+pastor de shetland,Shetland Sheepdog,peitoral_airmesh,certo,M,M,M,True,0,igual,9.0,37.0,42.5,45.0,52.5
+pastor de shetland,Shetland Sheepdog,peitoral_softerwalk,certo,P,M,M,False,1,app maior,9.0,37.0,42.5,45.0,52.5
+pastor de shetland,Shetland Sheepdog,peitoral_flyharness,certo,2,2,2,True,0,igual,9.0,37.0,42.5,45.0,52.5
+pastor de shetland,Shetland Sheepdog,peitoral_airmesh_ajustavel,provável,M,M,M,True,0,igual,9.0,37.0,42.5,45.0,52.5
+pastor de shetland,Shetland Sheepdog,peitoral_antipuxao,provável,P,P,P,True,0,igual,9.0,37.0,42.5,45.0,52.5
+pequinês,Pekingese,coleira,certo,P,P,P,True,0,igual,4.8,20.0,32.5,37.5,42.5
+pequinês,Pekingese,peitoral_airmesh,certo,P,M,M,False,1,app maior,4.8,20.0,32.5,37.5,42.5
+pequinês,Pekingese,peitoral_flyharness,certo,1,2,2,False,1,app maior,4.8,20.0,32.5,37.5,42.5
+pequinês,Pekingese,peitoral_airmesh_ajustavel,provável,P,P,P,True,0,igual,4.8,20.0,32.5,37.5,42.5
+pequinês,Pekingese,peitoral_antipuxao,provável,P,P,P,True,0,igual,4.8,20.0,32.5,37.5,42.5
+pinscher,Miniature Pinscher,coleira,certo,PP,PP,PP,True,0,igual,6.5,31.5,29.0,36.0,43.0
+pinscher,Miniature Pinscher,peitoral_airmesh,certo,PP,P,P,False,1,app maior,6.5,31.5,29.0,36.0,43.0
+pinscher,Miniature Pinscher,peitoral_airmesh_ajustavel,provável,PP,P,P,False,1,app maior,6.5,31.5,29.0,36.0,43.0
+pinscher,Miniature Pinscher,peitoral_antipuxao,provável,P,P,P,True,0,igual,6.5,31.5,29.0,36.0,43.0
+poodle,Miniature and Medium Poodle,coleira,certo,P,P,P,True,0,igual,11.0,40.0,36.0,32.5,40.0
+poodle,Miniature and Medium Poodle,peitoral_airmesh,certo,P,M,M,False,1,app maior,11.0,40.0,36.0,32.5,40.0
+poodle,Miniature and Medium Poodle,peitoral_flyharness,certo,2,1,1,False,1,app menor,11.0,40.0,36.0,32.5,40.0
+poodle,Miniature and Medium Poodle,peitoral_airmesh_ajustavel,provável,P,P,P,True,0,igual,11.0,40.0,36.0,32.5,40.0
+poodle,Miniature and Medium Poodle,peitoral_antipuxao,provável,P,P,P,True,0,igual,11.0,40.0,36.0,32.5,40.0
+pug,Pug,coleira,certo,M,M,M,True,0,igual,7.5,27.5,40.0,31.5,55.0
+pug,Pug,peitoral_airmesh,certo,M,M,M,True,0,igual,7.5,27.5,40.0,31.5,55.0
+pug,Pug,peitoral_flyharness,certo,2,2,2,True,0,igual,7.5,27.5,40.0,31.5,55.0
+pug,Pug,peitoral_airmesh_ajustavel,provável,M,M,M,True,0,igual,7.5,27.5,40.0,31.5,55.0
+rhodesian ridgeback,Rhodesian Ridgeback,coleira,certo,G,G,G,True,0,igual,39.5,65.0,57.0,62.5,100.0
+rhodesian ridgeback,Rhodesian Ridgeback,peitoral_softerwalk,certo,G,G,G,True,0,igual,39.5,65.0,57.0,62.5,100.0
+rhodesian ridgeback,Rhodesian Ridgeback,peitoral_flyharness,certo,5,5,5,True,0,igual,39.5,65.0,57.0,62.5,100.0
+rottweiler,Rottweiler,coleira,certo,G,G,G,True,0,igual,50.0,61.5,62.5,74.5,100.0
+rottweiler,Rottweiler,peitoral_softerwalk,certo,G,G,G,True,0,igual,50.0,61.5,62.5,74.5,100.0
+rottweiler,Rottweiler,peitoral_flyharness,certo,5,5,5,True,0,igual,50.0,61.5,62.5,74.5,100.0
+são bernardo,Saint Bernard,coleira,certo,G,G,G,True,0,igual,77.5,75.0,60.0,72.5,110.0
+são bernardo,Saint Bernard,peitoral_softerwalk,certo,G,G,G,True,0,igual,77.5,75.0,60.0,72.5,110.0
+schanuzer,Miniature Schnauzer,coleira,certo,P,P,P,True,0,igual,6.5,32.5,32.5,35.0,42.5
+schanuzer,Miniature Schnauzer,peitoral_airmesh,certo,P,M,M,False,1,app maior,6.5,32.5,32.5,35.0,42.5
+schanuzer,Miniature Schnauzer,peitoral_flyharness,certo,2,1,2,False,1,app menor,6.5,32.5,32.5,35.0,42.5
+schanuzer,Miniature Schnauzer,peitoral_airmesh_ajustavel,provável,P,P,P,True,0,igual,6.5,32.5,32.5,35.0,42.5
+schanuzer,Miniature Schnauzer,peitoral_antipuxao,provável,P,P,P,True,0,igual,6.5,32.5,32.5,35.0,42.5
+scottish terrier,Scottish Terrier,coleira,certo,P,M,M,False,1,app maior,9.5,26.5,40.0,42.5,67.5
+scottish terrier,Scottish Terrier,peitoral_airmesh,certo,P,G,G,False,2,app maior,9.5,26.5,40.0,42.5,67.5
+scottish terrier,Scottish Terrier,peitoral_flyharness,certo,2,3,3,False,1,app maior,9.5,26.5,40.0,42.5,67.5
+scottish terrier,Scottish Terrier,peitoral_airmesh_ajustavel,provável,P,G,G,False,2,app maior,9.5,26.5,40.0,42.5,67.5
+scottish terrier,Scottish Terrier,peitoral_antipuxao,provável,P,G,G,False,2,app maior,9.5,26.5,40.0,42.5,67.5
+setter irlandés,Irish Red Setter,coleira,certo,G,M,M,False,1,app menor,27.5,64.5,42.5,70.0,80.0
+setter irlandés,Irish Red Setter,peitoral_airmesh,certo,G,G,G,True,0,igual,27.5,64.5,42.5,70.0,80.0
+setter irlandés,Irish Red Setter,peitoral_softerwalk,certo,M,G,G,False,1,app maior,27.5,64.5,42.5,70.0,80.0
+setter irlandés,Irish Red Setter,peitoral_flyharness,certo,4,5,5,False,1,app maior,27.5,64.5,42.5,70.0,80.0
+setter irlandés,Irish Red Setter,peitoral_airmesh_ajustavel,provável,G,G,G,True,0,igual,27.5,64.5,42.5,70.0,80.0
+setter irlandés,Irish Red Setter,peitoral_antipuxao,provável,M,G,G,False,1,app maior,27.5,64.5,42.5,70.0,80.0
+american staffordshire,American Staffordshire Terrier,coleira,certo,G,G,G,True,0,igual,16.0,45.5,55.0,42.5,52.5
+american staffordshire,American Staffordshire Terrier,peitoral_airmesh,certo,M,M,M,True,0,igual,16.0,45.5,55.0,42.5,52.5
+american staffordshire,American Staffordshire Terrier,peitoral_softerwalk,certo,M,M,M,True,0,igual,16.0,45.5,55.0,42.5,52.5
+american staffordshire,American Staffordshire Terrier,peitoral_flyharness,certo,3,2,2,False,1,app menor,16.0,45.5,55.0,42.5,52.5
+american staffordshire,American Staffordshire Terrier,peitoral_airmesh_ajustavel,provável,M,M,M,True,0,igual,16.0,45.5,55.0,42.5,52.5
+staff bull terrier,Staffordshire Bull Terrier,coleira,certo,G,G,G,True,0,igual,14.0,35.0,52.5,45.0,46.0
+staff bull terrier,Staffordshire Bull Terrier,peitoral_airmesh,certo,G,M,M,False,1,app menor,14.0,35.0,52.5,45.0,46.0
+staff bull terrier,Staffordshire Bull Terrier,peitoral_softerwalk,certo,M,M,M,True,0,igual,14.0,35.0,52.5,45.0,46.0
+staff bull terrier,Staffordshire Bull Terrier,peitoral_flyharness,certo,3,2,2,False,1,app menor,14.0,35.0,52.5,45.0,46.0
+staff bull terrier,Staffordshire Bull Terrier,peitoral_airmesh_ajustavel,provável,G,M,M,False,1,app menor,14.0,35.0,52.5,45.0,46.0
+shih-tzu,Shih Tzu,coleira,certo,P,P,P,True,0,igual,6.5,26.0,36.0,35.0,42.5
+shih-tzu,Shih Tzu,peitoral_airmesh,certo,P,M,M,False,1,app maior,6.5,26.0,36.0,35.0,42.5
+shih-tzu,Shih Tzu,peitoral_flyharness,certo,1,2,2,False,1,app maior,6.5,26.0,36.0,35.0,42.5
+shih-tzu,Shih Tzu,peitoral_airmesh_ajustavel,provável,P,M,P,False,1,app maior,6.5,26.0,36.0,35.0,42.5
+shih-tzu,Shih Tzu,peitoral_antipuxao,provável,P,P,P,True,0,igual,6.5,26.0,36.0,35.0,42.5
+spitz alemão,Miniature Spitz,coleira,certo,PP,P,P,False,1,app maior,2.3,25.5,37.5,32.5,47.5
+spitz alemão,Miniature Spitz,peitoral_airmesh,certo,PP,M,M,False,2,app maior,2.3,25.5,37.5,32.5,47.5
+spitz alemão,Miniature Spitz,peitoral_flyharness,certo,1,2,2,False,1,app maior,2.3,25.5,37.5,32.5,47.5
+spitz alemão,Miniature Spitz,peitoral_airmesh_ajustavel,provável,PP,M,M,False,2,app maior,2.3,25.5,37.5,32.5,47.5
+spitz alemão,Miniature Spitz,peitoral_antipuxao,provável,P,P,P,True,0,igual,2.3,25.5,37.5,32.5,47.5
+teckel,Dachshund,coleira,certo,P,P,P,True,0,igual,7.0,20.5,35.0,37.5,42.5
+teckel,Dachshund,peitoral_airmesh,certo,P,M,M,False,1,app maior,7.0,20.5,35.0,37.5,42.5
+teckel,Dachshund,peitoral_flyharness,certo,2,2,2,True,0,igual,7.0,20.5,35.0,37.5,42.5
+teckel,Dachshund,peitoral_airmesh_ajustavel,provável,P,P,P,True,0,igual,7.0,20.5,35.0,37.5,42.5
+teckel,Dachshund,peitoral_antipuxao,provável,P,P,P,True,0,igual,7.0,20.5,35.0,37.5,42.5
+terra-nova,Newfoundland,coleira,certo,G,G,G,True,0,igual,57.5,68.5,60.0,70.0,110.0
+terra-nova,Newfoundland,peitoral_softerwalk,certo,G,G,G,True,0,igual,57.5,68.5,60.0,70.0,110.0
+west highland,West Highland White Terrier,coleira,certo,P,P,P,True,0,igual,8.0,28.0,35.0,35.5,52.5
+west highland,West Highland White Terrier,peitoral_airmesh,certo,P,M,M,False,1,app maior,8.0,28.0,35.0,35.5,52.5
+west highland,West Highland White Terrier,peitoral_flyharness,certo,2,2,2,True,0,igual,8.0,28.0,35.0,35.5,52.5
+west highland,West Highland White Terrier,peitoral_airmesh_ajustavel,provável,P,M,M,False,1,app maior,8.0,28.0,35.0,35.5,52.5
+west highland,West Highland White Terrier,peitoral_antipuxao,provável,P,P,P,True,0,igual,8.0,28.0,35.0,35.5,52.5
+whippet,Whippet,coleira,certo,PP,M,M,False,2,app maior,12.5,45.8,42.5,42.5,57.5
+whippet,Whippet,peitoral_flyharness,certo,2,2,2,True,0,igual,12.5,45.8,42.5,42.5,57.5
+yorkshire,Yorkshire Terrier,coleira,certo,PP,PP,PP,True,0,igual,2.2,19.9,27.5,27.5,37.5
+yorkshire,Yorkshire Terrier,peitoral_airmesh,certo,PP,P,P,False,1,app maior,2.2,19.9,27.5,27.5,37.5
+yorkshire,Yorkshire Terrier,peitoral_flyharness,certo,1,1,1,True,0,igual,2.2,19.9,27.5,27.5,37.5
+yorkshire,Yorkshire Terrier,peitoral_airmesh_ajustavel,provável,PP,P,P,False,1,app maior,2.2,19.9,27.5,27.5,37.5
+yorkshire,Yorkshire Terrier,peitoral_antipuxao,provável,P,P,P,True,0,igual,2.2,19.9,27.5,27.5,37.5
