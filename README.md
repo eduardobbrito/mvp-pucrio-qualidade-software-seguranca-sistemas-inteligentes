@@ -132,6 +132,8 @@ O campo `raca` é opcional (nome da raça como em `/api/racas`) e só serve para
 
 ### Fontes
 
+Não encontrei base pública com pescoço, tórax e comprimento medidos cão a cão, então usei dados reais no nível de **raça** (TARIGS, com AKC para completar lacunas) e gerei os cães de treino por simulação dentro dessas faixas. O notebook explica isso na seção "Sobre o dataset", com o que é real, o que é simulado e o que isso significa para as métricas.
+
 | Fonte | Uso | Cobertura |
 |---|---|---|
 | [TARIGS – Size table](https://tarigs.com/size-table-dog/) | Tabela principal: peso, altura, pescoço, costas e tórax | 65 raças |
