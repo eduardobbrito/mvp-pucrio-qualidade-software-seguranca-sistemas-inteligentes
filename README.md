@@ -68,7 +68,9 @@ python gerar_dataset.py            # 24 cães por raça, seed 42 (reprodutível)
 
 ### 2. Notebook no Google Colab
 
-Clique no botão **Abrir no Colab** acima e use **Ambiente de execução → Executar tudo** (cerca de 1 minuto). Não é preciso configurar nada: o notebook lê os dados pela URL Raw deste repositório (`REPO_RAW`), a partir de `data/dataset_zeedog_racas.csv`, `data/racas_tarigs.csv` e `data/raw/breedSizes_zeedog.json`.
+Link do notebook no Colab: https://colab.research.google.com/github/eduardobbrito/mvp-pucrio-engenharia-de-software/blob/main/notebooks/MVP_ZeeDog_Recomendacao_Tamanho.ipynb
+
+Abra o link (ou clique no botão **Abrir no Colab** acima) e use **Ambiente de execução → Executar tudo** (cerca de 1 minuto). Não é preciso configurar nada: o notebook lê os dados pela URL Raw deste repositório (`REPO_RAW`), a partir de `data/dataset_zeedog_racas.csv`, `data/racas_tarigs.csv` e `data/raw/breedSizes_zeedog.json`.
 
 ### 3. Testes automatizados
 
